@@ -1,0 +1,198 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+    background:#0f0f0f;
+}
+
+/* ========================= */
+/* CONTENEDOR */
+/* ========================= */
+
+.contenedor-login{
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+}
+
+.lado-imagen{
+    width:50%;
+
+    background-image: url("../img/descarga.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+/* ========================= */
+/* FORMULARIO */
+/* ========================= */
+
+.login{
+
+    width:420px;
+
+    background:#1b1b1b;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.login h1{
+
+    color:#D4AF37;
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+}
+
+.login h2{
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.login p{
+
+    color:#b8b8b8;
+
+    margin-bottom:35px;
+
+    line-height:1.6;
+
+}
+
+.login label{
+
+    color:white;
+
+    display:block;
+
+    margin-bottom:8px;
+
+    margin-top:20px;
+
+    font-weight:500;
+
+}
+
+.login input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2a2a2a;
+
+    color:white;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.login input:focus{
+
+    outline:none;
+
+    border:2px solid #D4AF37;
+
+}
+
+.login button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:35px;
+
+    background:#D4AF37;
+
+    color:#111;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login button:hover{
+
+    transform:translateY(-3px);
+
+    background:#f2cb4d;
+
+}
+
+.password{
+
+    position:relative;
+
+}
+
+.password input{
+
+    width:100%;
+
+    padding-right:50px;
+
+}
+
+.password span{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    user-select:none;
+
+}

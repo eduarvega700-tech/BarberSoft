@@ -1,0 +1,447 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    display:flex;
+
+    background:#111;
+
+    color:white;
+
+}
+
+.sidebar{
+
+    width:270px;
+
+    height:100vh;
+
+    background:#1b1b1b;
+
+    padding:30px;
+
+}
+
+.sidebar h2{
+
+    color:#D4AF37;
+
+    margin-bottom:40px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:15px 10px;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.sidebar li:hover{
+
+    background:#D4AF37;
+
+    color:#111;
+
+}
+
+.contenido{
+
+    flex:1;
+
+    padding:50px;
+
+}
+
+.contenido h1{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+/* ========================= */
+/* TARJETAS */
+/* ========================= */
+
+.tarjeta{
+
+    width:250px;
+
+    background:#1d1d1d;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    transition:.4s;
+
+    border:1px solid #2d2d2d;
+
+    cursor:pointer;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#D4AF37;
+
+    box-shadow:0 15px 35px rgba(212,175,55,.25);
+
+}
+
+.tarjeta i{
+
+    font-size:38px;
+
+    color:#D4AF37;
+
+    margin-bottom:20px;
+
+}
+
+.tarjeta h3{
+
+    color:#bdbdbd;
+
+    margin-bottom:12px;
+
+    font-size:18px;
+
+}
+
+.tarjeta span{
+
+    display:block;
+
+    font-size:34px;
+
+    color:white;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.tarjeta small{
+
+    color:#8f8f8f;
+
+    font-size:15px;
+
+}
+
+/* ========================= */
+/* BARRA SUPERIOR */
+/* ========================= */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.topbar input{
+
+    width:320px;
+
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.topbar input:focus{
+
+    outline:none;
+
+    border:2px solid #D4AF37;
+
+}
+
+.usuario{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+.sidebar li i{
+
+    width:30px;
+
+    text-align:center;
+
+    margin-right:10px;
+
+    font-size:18px;
+
+}
+
+/*========================*/
+/* PERFIL */
+/*========================*/
+
+.usuario{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.usuario i{
+
+    font-size:22px;
+
+    color:#d4af37;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.usuario i:hover{
+
+    transform:scale(1.2);
+
+}
+
+.perfil{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.perfil img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #D4AF37;
+
+}
+
+.perfil h4{
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+.perfil small{
+
+    color:#9c9c9c;
+
+}
+
+/*========================*/
+/* PANEL DE CITAS */
+/*========================*/
+
+.panel-citas{
+
+    margin-top:40px;
+
+    background:#1d1d1d;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    border:1px solid #2d2d2d;
+
+}
+
+.panel-citas h2{
+
+    margin-bottom:25px;
+
+    color:#D4AF37;
+
+}
+
+.panel-citas table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.panel-citas th{
+
+    text-align:left;
+
+    padding:15px;
+
+    background:#272727;
+
+    color:#D4AF37;
+
+}
+
+.panel-citas td{
+
+    padding:15px;
+
+    border-bottom:1px solid #333;
+
+}
+
+.panel-citas tr:hover{
+
+    background:#252525;
+
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenido-dashboard{
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:flex-start;
+
+    margin-top:35px;
+
+}
+
+/* TARJETAS */
+
+.tarjetas{
+
+    flex:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+/* PANEL DE CITAS */
+
+.panel-citas{
+
+    flex:1;
+
+} 
+
+/* ============================= */
+/* DISTRIBUCIÓN DEL DASHBOARD */
+/* ============================= */
+
+.contenido-dashboard{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 35px;
+
+    margin-top: 30px;
+
+}
+
+.tarjetas{
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+.panel-citas{
+
+    width: 100%;
+
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .tarjetas{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .tarjetas{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
